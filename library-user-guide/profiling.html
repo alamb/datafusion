@@ -26,25 +26,25 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="../_static/theme_overrides.css?v=d08b24aa" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_overrides.css?v=543d738a" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
     <script src="../_static/documentation_options.js?v=a8da1a53"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'library-user-guide/profiling';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.23.0';
-        DOCUMENTATION_OPTIONS.theme_switcher_json_url = '/datafusion/_static/versions.json';
+        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
+        DOCUMENTATION_OPTIONS.theme_switcher_json_url = '/_static/versions.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'main';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
             false;
@@ -107,7 +107,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -179,14 +179,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -206,7 +206,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -220,7 +220,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -256,14 +256,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -350,21 +350,7 @@
 <ul class="current nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="index.html">Introduction</a></li>
 <li class="toctree-l1"><a class="reference internal" href="securing-datafusion.html">Securing DataFusion</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="upgrading/index.html">Upgrade Guides</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="upgrading/56.0.0.html">DataFusion 56.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="upgrading/55.0.0.html">DataFusion 55.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="upgrading/54.0.0.html">DataFusion 54.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="upgrading/53.0.0.html">DataFusion 53.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="upgrading/52.0.0.html">DataFusion 52.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="upgrading/51.0.0.html">DataFusion 51.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="upgrading/50.0.0.html">DataFusion 50.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="upgrading/49.0.0.html">DataFusion 49.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="upgrading/48.0.1.html">DataFusion 48.0.1</a></li>
-<li class="toctree-l2"><a class="reference internal" href="upgrading/48.0.0.html">DataFusion 48.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="upgrading/47.0.0.html">DataFusion 47.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="upgrading/46.0.0.html">DataFusion 46.0.0</a></li>
-</ul>
-</details></li>
+<li class="toctree-l1"><a class="reference internal" href="upgrading/index.html">Upgrade Guide</a></li>
 <li class="toctree-l1"><a class="reference internal" href="extensions.html">Extensions List</a></li>
 <li class="toctree-l1"><a class="reference internal" href="using-the-sql-api.html">Using the SQL API</a></li>
 <li class="toctree-l1"><a class="reference internal" href="extending-sql.html">Extending SQL Syntax</a></li>
@@ -394,7 +380,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../contributor-guide/development_environment.html">Development Environment</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../contributor-guide/architecture.html">Architecture</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../contributor-guide/architecture/dependency-graph.html">Workspace Dependency Graph</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../contributor-guide/testing.html">Testing</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../contributor-guide/testing.html">Testing</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../contributor-guide/testing_infrastructure.html">Testing Infrastructure</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1"><a class="reference internal" href="../contributor-guide/api-health.html">API health policy</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../contributor-guide/howtos.html">HOWTOs</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../contributor-guide/release_management.html">Release Management</a></li>
@@ -418,6 +407,7 @@
 <li class="toctree-l1"><a class="reference external" href="https://datafusion.apache.org/comet/">DataFusion Comet</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://datafusion.apache.org/java/">DataFusion Java</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://datafusion.apache.org/python/">DataFusion Python</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/apache/datafusion-spark/">DataFusion Spark</a></li>
 </ul>
 
     
@@ -457,7 +447,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">Profiling Cookbook</span></li>
@@ -477,111 +467,109 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <!---
-  Licensed to the Apache Software Foundation (ASF) under one
-  or more contributor license agreements.  See the NOTICE file
-  distributed with this work for additional information
-  regarding copyright ownership.  The ASF licenses this file
-  to you under the Apache License, Version 2.0 (the
-  "License"); you may not use this file except in compliance
-  with the License.  You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-  Unless required by applicable law or agreed to in writing,
-  software distributed under the License is distributed on an
-  "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
-  KIND, either express or implied.  See the License for the
-  specific language governing permissions and limitations
-  under the License.
+  <!--
+SPDX-License-Identifier: Apache-2.0
+SPDX-FileCopyrightText: See the NOTICE file distributed with this work for additional information regarding copyright ownership
+SPDX-FileContributor: Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements
 -->
 <section id="profiling-cookbook">
 <h1>Profiling Cookbook<a class="headerlink" href="#profiling-cookbook" title="Link to this heading">#</a></h1>
-<p>The section contains examples how to perform CPU profiling for Apache DataFusion on different operating systems.</p>
-<section id="building-a-flame-graph">
-<h2>Building a flame graph<a class="headerlink" href="#building-a-flame-graph" title="Link to this heading">#</a></h2>
-<p><a class="reference external" href="https://youtu.be/2z11xtYw_xs">Video: how to CPU profile DataFusion with a Flamegraph</a></p>
-<p>A flamegraph is a visual representation of which functions are being run
-You can create flamegraphs in many ways; The instructions below are for
-<a class="reference external" href="https://github.com/flamegraph-rs/flamegraph">cargo-flamegraph</a> which results
-in images such as this:</p>
-<p><img alt="Flamegraph" src="../_images/flamegraph.svg" /></p>
-</section>
-<section id="macos">
-<h2>MacOS<a class="headerlink" href="#macos" title="Link to this heading">#</a></h2>
-<section id="step-1-install-the-flamegraph-tool">
-<h3>Step 1: Install the flamegraph Tool<a class="headerlink" href="#step-1-install-the-flamegraph-tool" title="Link to this heading">#</a></h3>
-<p>To install flamegraph, run:</p>
-<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>cargo<span class="w"> </span>install<span class="w"> </span>flamegraph
+<p>The section contains examples of how to perform CPU profiling for Apache DataFusion on different operating systems.</p>
+<p>Here is a video walkthrough of the profiling cookbook:</p>
+<p><a class="reference external" href="https://youtu.be/5T0c4MOxDxI"><img alt="Video walkthrough of the profiling cookbook" src="../_images/profiling_video.jpg" /></a></p>
+<section id="step-1-prepare-the-workload-and-build-the-profiling-binary">
+<h2>Step 1: Prepare the workload, and build the profiling binary<a class="headerlink" href="#step-1-prepare-the-workload-and-build-the-profiling-binary" title="Link to this heading">#</a></h2>
+<p>First, gather the command and ensure you’re in the directory containing the
+necessary data files for your DataFusion query.</p>
+<p>To run an individual query or arbitrary SQL, use
+<a class="reference internal" href="../user-guide/cli/overview.html"><span class="std std-doc"><code class="docutils literal notranslate"><span class="pre">datafusion-cli</span></code></span></a>. For example, to run a simple
+query using <code class="docutils literal notranslate"><span class="pre">datafusion-cli</span></code> against the ClickBench files in the
+<code class="docutils literal notranslate"><span class="pre">benchmarks/data</span></code> directory, you can use:</p>
+<p>If you haven’t already, fetch the ClickBench data using <code class="docutils literal notranslate"><span class="pre">./benchmarks/bench.sh</span> <span class="pre">data</span> <span class="pre">clickbench_partitioned</span></code> to download data used by the example.</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>datafusion-cli<span class="w"> </span>-c<span class="w"> </span><span class="s2">&quot;SELECT COUNT(*) FROM &#39;benchmarks/data/hits_partitioned&#39; WHERE \&quot;URL\&quot; LIKE &#39;%google%&#39;;&quot;</span>
+</pre></div>
+</div>
+<p>To run ClickBench or other benchmarks, use the
+<a class="reference external" href="https://github.com/apache/datafusion/blob/main/benchmarks/README.md#running-benchmark_runner-directly"><code class="docutils literal notranslate"><span class="pre">benchmark_runner</span></code></a>.
+For example, to run Q22 from the ClickBench benchmark, you can use:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>benchmark_runner<span class="w"> </span>clickbench<span class="w"> </span>--query<span class="w"> </span><span class="m">22</span>
+</pre></div>
+</div>
+<p>Note that the <code class="docutils literal notranslate"><span class="pre">release</span></code> profile strips debug information. To get debug symbols,
+you need to build the binary with either the <code class="docutils literal notranslate"><span class="pre">release-nonlto</span></code> or <code class="docutils literal notranslate"><span class="pre">profiling</span></code>
+profile.</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span><span class="c1"># release-nonlto is the fastest to recompile, but is not as optimized as a</span>
+<span class="c1"># real release build. You should always use `profiling` to verify any findings.</span>
+cargo<span class="w"> </span>build<span class="w"> </span>--profile<span class="o">=</span>release-nonlto<span class="w"> </span>--bin<span class="w"> </span>datafusion-cli
+</pre></div>
+</div>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span><span class="c1"># `profiling` is a full release build with debug symbols.</span>
+<span class="c1"># It is slower to compile but gives the most accurate profiling results.</span>
+cargo<span class="w"> </span>build<span class="w"> </span>--profile<span class="o">=</span>profiling<span class="w"> </span>--bin<span class="w"> </span>datafusion-cli
 </pre></div>
 </div>
 </section>
-<section id="step-2-prepare-your-environment">
-<h3>Step 2: Prepare Your Environment<a class="headerlink" href="#step-2-prepare-your-environment" title="Link to this heading">#</a></h3>
-<p>Ensure that you’re in the directory containing the necessary data files for your DataFusion query. The flamegraph tool will profile the execution of your query against this data.</p>
-</section>
-<section id="step-3-running-the-flamegraph-tool">
-<h3>Step 3: Running the Flamegraph Tool<a class="headerlink" href="#step-3-running-the-flamegraph-tool" title="Link to this heading">#</a></h3>
-<p>To generate a flamegraph, you’ll need to use the <code class="docutils literal notranslate"><span class="pre">--</span></code> separator to pass arguments to the binary you’re profiling. For datafusion-cli, you need to make sure to run the command with sudo permissions (especially on macOS, where DTrace requires elevated privileges).</p>
-<p>Here is a general example:</p>
-<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>sudo<span class="w"> </span>flamegraph<span class="w"> </span>--<span class="w"> </span>datafusion-cli<span class="w"> </span>-f<span class="w"> </span>&lt;path_to_sql_file/sql_file.sql&gt;
+<section id="step-2-generate-a-profile">
+<h2>Step 2: Generate a profile<a class="headerlink" href="#step-2-generate-a-profile" title="Link to this heading">#</a></h2>
+<p>You can use multiple tools to generate a profile, including <a class="reference external" href="https://github.com/mstange/samply"><code class="docutils literal notranslate"><span class="pre">samply</span></code></a>,
+an excellent cross-platform profiler that works on Linux, macOS, and Windows. It
+can profile any binary, including <code class="docutils literal notranslate"><span class="pre">datafusion-cli</span></code> or <code class="docutils literal notranslate"><span class="pre">benchmark_runner</span></code>.</p>
+<p>First install Samply.</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span><span class="c1"># samply is also distributed via homebrew `brew install samply`</span>
+cargo<span class="w"> </span>install<span class="w"> </span>--locked<span class="w"> </span>samply
 </pre></div>
 </div>
-<section id="example-generating-a-flamegraph-for-a-specific-query">
-<h4>Example: Generating a Flamegraph for a Specific Query<a class="headerlink" href="#example-generating-a-flamegraph-for-a-specific-query" title="Link to this heading">#</a></h4>
-<p>Here is an example using <code class="docutils literal notranslate"><span class="pre">28.sql</span></code>:</p>
-<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>sudo<span class="w"> </span>flamegraph<span class="w"> </span>--<span class="w"> </span>datafusion-cli<span class="w"> </span>-f<span class="w"> </span><span class="m">28</span>.sql
+<p>Then run it with the binary you want to profile.</p>
+<p>For example, to profile a query using <code class="docutils literal notranslate"><span class="pre">samply</span></code> and <code class="docutils literal notranslate"><span class="pre">datafusion-cli</span></code>, you could
+use:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>samply<span class="w"> </span>record<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>./target/release-nonlto/datafusion-cli<span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>-c<span class="w"> </span><span class="s2">&quot;SELECT COUNT(*) FROM &#39;benchmarks/data/hits_partitioned&#39; WHERE \&quot;URL\&quot; LIKE &#39;%google%&#39;;&quot;</span>
 </pre></div>
 </div>
-<p>You can also invoke the flamegraph tool with <code class="docutils literal notranslate"><span class="pre">cargo</span></code> to profile a specific test or benchmark.</p>
-</section>
-<section id="example-flamegraph-for-a-specific-test">
-<h4>Example: Flamegraph for a specific test:<a class="headerlink" href="#example-flamegraph-for-a-specific-test" title="Link to this heading">#</a></h4>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nv">CARGO_PROFILE_RELEASE_DEBUG</span><span class="o">=</span><span class="nb">true</span><span class="w"> </span>cargo<span class="w"> </span>flamegraph<span class="w"> </span>--root<span class="w"> </span>--unit-test<span class="w"> </span>datafusion<span class="w">  </span>--<span class="w"> </span>dataframe::tests::test_array_agg
+<p>To profile Q22 from the ClickBench benchmark using <code class="docutils literal notranslate"><span class="pre">samply</span></code>, use:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span><span class="c1"># Fetch ClickBench data if you haven&#39;t already</span>
+./benchmarks/bench.sh<span class="w"> </span>data<span class="w"> </span>clickbench_partitioned
+<span class="c1"># Build benchmark runner if you haven&#39;t already</span>
+cargo<span class="w"> </span>build<span class="w"> </span>--profile<span class="o">=</span>release-nonlto<span class="w"> </span>--bin<span class="w"> </span>benchmark_runner
+<span class="c1"># Run the benchmark runner with a specific query and profile it with Samply</span>
+samply<span class="w"> </span>record<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>target/release-nonlto/benchmark_runner<span class="w"> </span>clickbench<span class="w"> </span>--query<span class="w"> </span><span class="m">22</span>
 </pre></div>
 </div>
-</section>
-<section id="example-flamegraph-for-a-benchmark">
-<h4>Example: Flamegraph for a benchmark<a class="headerlink" href="#example-flamegraph-for-a-benchmark" title="Link to this heading">#</a></h4>
-<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nv">CARGO_PROFILE_RELEASE_DEBUG</span><span class="o">=</span><span class="nb">true</span><span class="w"> </span>cargo<span class="w"> </span>flamegraph<span class="w"> </span>--root<span class="w"> </span>--bench<span class="w"> </span>sql_planner<span class="w"> </span>--<span class="w"> </span>--bench
+<p><strong>NOTE</strong>: If you see symbols such as <code class="docutils literal notranslate"><span class="pre">fun_2810aa4</span></code> rather than Rust names, you
+need to rebuild your binary with symbols (e.g. <code class="docutils literal notranslate"><span class="pre">release-nonlto</span></code> or <code class="docutils literal notranslate"><span class="pre">profiling</span></code>
+as described above).</p>
+<p>To profile Q22 from the TPC-H benchmark using <code class="docutils literal notranslate"><span class="pre">samply</span></code>, use:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span><span class="c1"># Create TPC-H SF=10 data if you haven&#39;t already</span>
+./benchmarks/bench.sh<span class="w"> </span>data<span class="w"> </span>tpch10
+<span class="c1"># Build benchmark runner if you haven&#39;t already</span>
+cargo<span class="w"> </span>build<span class="w"> </span>--profile<span class="w"> </span>profiling<span class="w"> </span>--bin<span class="w"> </span>benchmark_runner
+samply<span class="w"> </span>record<span class="w"> </span>./target/profiling/benchmark_runner<span class="w"> </span>tpch<span class="w"> </span>--scale-factor<span class="w"> </span><span class="m">10</span><span class="w"> </span>--iterations<span class="w"> </span><span class="m">5</span><span class="w"> </span>--query<span class="w"> </span><span class="m">22</span>
 </pre></div>
 </div>
-</section>
-</section>
-<section id="cpu-profiling-with-xcode-instruments">
-<h3>CPU profiling with XCode Instruments<a class="headerlink" href="#cpu-profiling-with-xcode-instruments" title="Link to this heading">#</a></h3>
-<p><a class="reference external" href="https://youtu.be/P3dXH61Kr5U">Video: how to CPU profile DataFusion with XCode Instruments</a></p>
-</section>
-</section>
-<section id="profiling-using-samply-cross-platform-profiler">
-<h2>Profiling using Samply cross platform profiler<a class="headerlink" href="#profiling-using-samply-cross-platform-profiler" title="Link to this heading">#</a></h2>
-<p>There is an opportunity to build flamegraphs, call trees and stack charts on any platform using
-<a class="reference external" href="https://github.com/mstange/samply">Samply</a></p>
-<p>Install Samply profiler</p>
-<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>cargo<span class="w"> </span>install<span class="w"> </span>--locked<span class="w"> </span>samply
-</pre></div>
-</div>
-<p>More Samply <a class="reference external" href="https://github.com/mstange/samply?tab=readme-ov-file#installation">installation options</a></p>
-<p>Run the profiler</p>
-<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>samply<span class="w"> </span>record<span class="w"> </span>--profile<span class="w"> </span>profiling<span class="w"> </span>./my-application<span class="w"> </span>my-arguments
-</pre></div>
-</div>
-<section id="profile-the-benchmark">
-<h3>Profile the benchmark<a class="headerlink" href="#profile-the-benchmark" title="Link to this heading">#</a></h3>
-<p><a class="reference external" href="https://github.com/apache/datafusion/blob/main/benchmarks/README.md#running-the-benchmarks">Set up benchmarks</a> if not yet done</p>
-<p>Example: Profile Q22 query from TPC-H benchmark.
-Note: <code class="docutils literal notranslate"><span class="pre">--profile</span> <span class="pre">profiling</span></code> to profile release optimized artifact with debug symbols</p>
-<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>cargo<span class="w"> </span>build<span class="w"> </span>--profile<span class="w"> </span>profiling<span class="w"> </span>--bin<span class="w"> </span>tpch
-samply<span class="w"> </span>record<span class="w"> </span>./target/profiling/tpch<span class="w"> </span>benchmark<span class="w"> </span>datafusion<span class="w"> </span>--iterations<span class="w"> </span><span class="m">5</span><span class="w"> </span>--path<span class="w"> </span>datafusion/benchmarks/data/tpch_sf10<span class="w"> </span>--prefer_hash_join<span class="w"> </span><span class="nb">true</span><span class="w"> </span>--format<span class="w"> </span>parquet<span class="w"> </span>-o<span class="w"> </span>datafusion/benchmarks/results/dev2/tpch_sf10.json<span class="w"> </span>--query<span class="w"> </span><span class="m">22</span>
-</pre></div>
-</div>
-<p>After sampling has completed the Samply starts a local server and navigates to the profiler</p>
+<p>After sampling has completed, Samply opens the Firefox profiler in your default
+browser and starts a local server.</p>
 <div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>Local<span class="w"> </span>server<span class="w"> </span>listening<span class="w"> </span>at<span class="w"> </span>http://127.0.0.1:3000
 </pre></div>
 </div>
 <p><img alt="img.png" src="../_images/samply_profiler.png" /></p>
-<p>Note: The Firefox profiler cannot be opened in Safari, please use Chrome or Firefox instead</p>
+<p>Note: If the Firefox profiler does not load in Safari, please use Chrome or
+Firefox instead.</p>
 </section>
+<section id="step-3-analyze-the-profile">
+<h2>Step 3: Analyze the profile<a class="headerlink" href="#step-3-analyze-the-profile" title="Link to this heading">#</a></h2>
+<p>Analyzing profiles is a complex topic and there are many ways to do it. The
+Samply profiler provides a flame graph view of the profile, which can help you
+identify hotspots in your code. You can also use other tools like <code class="docutils literal notranslate"><span class="pre">perf</span></code> on
+Linux or <code class="docutils literal notranslate"><span class="pre">Instruments</span></code> on macOS to analyze the profile.</p>
+<p>In general, you want to look for</p>
+<ol class="arabic simple">
+<li><p>The functions that take a significant amount of time.</p></li>
+<li><p>The call stack to see which functions are calling the expensive functions</p></li>
+</ol>
+<p>Optimization typically involves optimizing the expensive functions or
+reducing the number of calls to them (e.g. caching or changing the algorithm).</p>
 </section>
 </section>
 
@@ -620,7 +608,7 @@ samply<span class="w"> </span>record<span class="w"> </span>./target/profiling/t
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -632,23 +620,9 @@ samply<span class="w"> </span>record<span class="w"> </span>./target/profiling/t
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#building-a-flame-graph">Building a flame graph</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#macos">MacOS</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#step-1-install-the-flamegraph-tool">Step 1: Install the flamegraph Tool</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#step-2-prepare-your-environment">Step 2: Prepare Your Environment</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#step-3-running-the-flamegraph-tool">Step 3: Running the Flamegraph Tool</a><ul class="nav section-nav flex-column">
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#example-generating-a-flamegraph-for-a-specific-query">Example: Generating a Flamegraph for a Specific Query</a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#example-flamegraph-for-a-specific-test">Example: Flamegraph for a specific test:</a></li>
-<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#example-flamegraph-for-a-benchmark">Example: Flamegraph for a benchmark</a></li>
-</ul>
-</li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cpu-profiling-with-xcode-instruments">CPU profiling with XCode Instruments</a></li>
-</ul>
-</li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#profiling-using-samply-cross-platform-profiler">Profiling using Samply cross platform profiler</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#profile-the-benchmark">Profile the benchmark</a></li>
-</ul>
-</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-1-prepare-the-workload-and-build-the-profiling-binary">Step 1: Prepare the workload, and build the profiling binary</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-2-generate-a-profile">Step 2: Generate a profile</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#step-3-analyze-the-profile">Step 3: Analyze the profile</a></li>
 </ul>
   </nav></div>
 
@@ -690,8 +664,8 @@ samply<span class="w"> </span>record<span class="w"> </span>./target/profiling/t
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
 <!-- Based on pydata_sphinx_theme/footer.html -->
 <footer class="footer mt-5 mt-md-0">

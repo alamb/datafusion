@@ -26,25 +26,25 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="../../_static/theme_overrides.css?v=d08b24aa" />
+    <link rel="stylesheet" type="text/css" href="../../_static/theme_overrides.css?v=543d738a" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
     <script src="../../_static/documentation_options.js?v=a8da1a53"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'user-guide/sql/operators';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.23.0';
-        DOCUMENTATION_OPTIONS.theme_switcher_json_url = '/datafusion/_static/versions.json';
+        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
+        DOCUMENTATION_OPTIONS.theme_switcher_json_url = '/_static/versions.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'main';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
             false;
@@ -107,7 +107,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -179,14 +179,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -206,7 +206,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -220,7 +220,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -256,14 +256,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -350,21 +350,7 @@
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../../library-user-guide/index.html">Introduction</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../library-user-guide/securing-datafusion.html">Securing DataFusion</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../library-user-guide/upgrading/index.html">Upgrade Guides</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../library-user-guide/upgrading/56.0.0.html">DataFusion 56.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../library-user-guide/upgrading/55.0.0.html">DataFusion 55.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../library-user-guide/upgrading/54.0.0.html">DataFusion 54.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../library-user-guide/upgrading/53.0.0.html">DataFusion 53.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../library-user-guide/upgrading/52.0.0.html">DataFusion 52.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../library-user-guide/upgrading/51.0.0.html">DataFusion 51.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../library-user-guide/upgrading/50.0.0.html">DataFusion 50.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../library-user-guide/upgrading/49.0.0.html">DataFusion 49.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../library-user-guide/upgrading/48.0.1.html">DataFusion 48.0.1</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../library-user-guide/upgrading/48.0.0.html">DataFusion 48.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../library-user-guide/upgrading/47.0.0.html">DataFusion 47.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../../library-user-guide/upgrading/46.0.0.html">DataFusion 46.0.0</a></li>
-</ul>
-</details></li>
+<li class="toctree-l1"><a class="reference internal" href="../../library-user-guide/upgrading/index.html">Upgrade Guide</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../library-user-guide/extensions.html">Extensions List</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../library-user-guide/using-the-sql-api.html">Using the SQL API</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../library-user-guide/extending-sql.html">Extending SQL Syntax</a></li>
@@ -394,7 +380,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../../contributor-guide/development_environment.html">Development Environment</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../contributor-guide/architecture.html">Architecture</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../contributor-guide/architecture/dependency-graph.html">Workspace Dependency Graph</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../contributor-guide/testing.html">Testing</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../contributor-guide/testing.html">Testing</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../contributor-guide/testing_infrastructure.html">Testing Infrastructure</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1"><a class="reference internal" href="../../contributor-guide/api-health.html">API health policy</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../contributor-guide/howtos.html">HOWTOs</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../contributor-guide/release_management.html">Release Management</a></li>
@@ -418,6 +407,7 @@
 <li class="toctree-l1"><a class="reference external" href="https://datafusion.apache.org/comet/">DataFusion Comet</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://datafusion.apache.org/java/">DataFusion Java</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://datafusion.apache.org/python/">DataFusion Python</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/apache/datafusion-spark/">DataFusion Spark</a></li>
 </ul>
 
     
@@ -457,7 +447,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -480,23 +470,10 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <!---
-  Licensed to the Apache Software Foundation (ASF) under one
-  or more contributor license agreements.  See the NOTICE file
-  distributed with this work for additional information
-  regarding copyright ownership.  The ASF licenses this file
-  to you under the Apache License, Version 2.0 (the
-  "License"); you may not use this file except in compliance
-  with the License.  You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-  Unless required by applicable law or agreed to in writing,
-  software distributed under the License is distributed on an
-  "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
-  KIND, either express or implied.  See the License for the
-  specific language governing permissions and limitations
-  under the License.
+  <!--
+SPDX-License-Identifier: Apache-2.0
+SPDX-FileCopyrightText: See the NOTICE file distributed with this work for additional information regarding copyright ownership
+SPDX-FileContributor: Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements
 -->
 <section id="operators-and-literals">
 <h1>Operators and Literals<a class="headerlink" href="#operators-and-literals" title="Link to this heading">#</a></h1>
@@ -522,7 +499,7 @@
 </div>
 </section>
 <section id="op-minus">
-<span id="id2"></span><h3><code class="docutils literal notranslate"><span class="pre">-</span></code><a class="headerlink" href="#op-minus" title="Link to this heading">#</a></h3>
+<span id="id2"></span><span id="-"></span><h3><code class="docutils literal notranslate"><span class="pre">-</span></code><a class="headerlink" href="#op-minus" title="Link to this heading">#</a></h3>
 <p>Subtraction</p>
 <div class="highlight-sql notranslate"><div class="highlight"><pre><span></span><span class="o">&gt;</span><span class="w"> </span><span class="k">SELECT</span><span class="w"> </span><span class="mi">4</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span>
 <span class="o">+</span><span class="c1">---------------------+</span>
@@ -586,6 +563,7 @@
 <li><p><a class="reference internal" href="#op-re-match-i">~* (regex case-insensitive match)</a></p></li>
 <li><p><a class="reference internal" href="#op-re-not-match">!~ (not regex match)</a></p></li>
 <li><p><a class="reference internal" href="#op-re-not-match-i">!~* (not regex case-insensitive match)</a></p></li>
+<li><p><a class="reference internal" href="#op-rlike">RLIKE (regex match, alias REGEXP)</a></p></li>
 </ul>
 <section id="op-eq">
 <span id="id6"></span><h3><code class="docutils literal notranslate"><span class="pre">=</span></code><a class="headerlink" href="#op-eq" title="Link to this heading">#</a></h3>
@@ -767,6 +745,18 @@
 </pre></div>
 </div>
 </section>
+<section id="op-rlike">
+<span id="rlike"></span><h3><code class="docutils literal notranslate"><span class="pre">RLIKE</span></code><a class="headerlink" href="#op-rlike" title="Link to this heading">#</a></h3>
+<p>Regex Match, the same as <code class="docutils literal notranslate"><span class="pre">~</span></code>. <code class="docutils literal notranslate"><span class="pre">REGEXP</span></code> is an alias, and <code class="docutils literal notranslate"><span class="pre">NOT</span> <span class="pre">RLIKE</span></code> and <code class="docutils literal notranslate"><span class="pre">NOT</span> <span class="pre">REGEXP</span></code> negate it.</p>
+<div class="highlight-sql notranslate"><div class="highlight"><pre><span></span><span class="o">&gt;</span><span class="w"> </span><span class="k">SELECT</span><span class="w"> </span><span class="s1">&#39;datafusion&#39;</span><span class="w"> </span><span class="n">RLIKE</span><span class="w"> </span><span class="s1">&#39;^datafusion(-cli)*&#39;</span><span class="p">;</span>
+<span class="o">+</span><span class="c1">------------------------------------------------------------+</span>
+<span class="o">|</span><span class="w"> </span><span class="n">regexp_like</span><span class="p">(</span><span class="n">Utf8</span><span class="p">(</span><span class="ss">&quot;datafusion&quot;</span><span class="p">),</span><span class="n">Utf8</span><span class="p">(</span><span class="ss">&quot;^datafusion(-cli)*&quot;</span><span class="p">))</span><span class="w"> </span><span class="o">|</span>
+<span class="o">+</span><span class="c1">------------------------------------------------------------+</span>
+<span class="o">|</span><span class="w"> </span><span class="k">true</span><span class="w">                                                       </span><span class="o">|</span>
+<span class="o">+</span><span class="c1">------------------------------------------------------------+</span>
+</pre></div>
+</div>
+</section>
 <section id="id17">
 <h3><code class="docutils literal notranslate"><span class="pre">~~</span></code><a class="headerlink" href="#id17" title="Link to this heading">#</a></h3>
 <p>Like Match</p>
@@ -923,7 +913,10 @@
 <li><p><a class="reference internal" href="#op-str-cat">|| (string concatenation)</a></p></li>
 <li><p><a class="reference internal" href="#op-arr-contains">&#64;&gt; (array contains)</a></p></li>
 <li><p><a class="reference internal" href="#op-arr-contained-by">&lt;&#64; (array is contained by)</a></p></li>
+<li><p><a class="reference internal" href="#op-arr-overlap">&amp;&amp; (array overlap)</a></p></li>
 <li><p><a class="reference internal" href="#op-at-time-zone">AT TIME ZONE</a></p></li>
+<li><p><a class="reference internal" href="#op-like-any">LIKE ANY (like any of a list of patterns)</a></p></li>
+<li><p><a class="reference internal" href="#op-ilike-any">ILIKE ANY (case-insensitive like any of a list of patterns)</a></p></li>
 </ul>
 <section id="op-str-cat">
 <span id="id26"></span><h3><code class="docutils literal notranslate"><span class="pre">||</span></code><a class="headerlink" href="#op-str-cat" title="Link to this heading">#</a></h3>
@@ -961,8 +954,21 @@
 </pre></div>
 </div>
 </section>
-<section id="at-time-zone">
-<span id="op-at-time-zone"></span><h3><code class="docutils literal notranslate"><span class="pre">AT</span> <span class="pre">TIME</span> <span class="pre">ZONE</span></code><a class="headerlink" href="#at-time-zone" title="Link to this heading">#</a></h3>
+<section id="op-arr-overlap">
+<span id="id29"></span><h3><code class="docutils literal notranslate"><span class="pre">&amp;&amp;</span></code><a class="headerlink" href="#op-arr-overlap" title="Link to this heading">#</a></h3>
+<p>Array Overlap: true if the arrays have at least one element in common. Equivalent to
+<a class="reference internal" href="scalar_functions.html#array-has-any"><span class="std std-ref"><code class="docutils literal notranslate"><span class="pre">array_has_any</span></code></span></a>.</p>
+<div class="highlight-sql notranslate"><div class="highlight"><pre><span></span><span class="o">&gt;</span><span class="w"> </span><span class="k">SELECT</span><span class="w"> </span><span class="p">[</span><span class="mi">1</span><span class="p">,</span><span class="mi">2</span><span class="p">]</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="p">[</span><span class="mi">2</span><span class="p">,</span><span class="mi">3</span><span class="p">];</span>
+<span class="o">+</span><span class="c1">----------------------------------------------------------------------------+</span>
+<span class="o">|</span><span class="w"> </span><span class="n">array_has_any</span><span class="p">(</span><span class="n">make_array</span><span class="p">(</span><span class="n">Int64</span><span class="p">(</span><span class="mi">1</span><span class="p">),</span><span class="n">Int64</span><span class="p">(</span><span class="mi">2</span><span class="p">)),</span><span class="n">make_array</span><span class="p">(</span><span class="n">Int64</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span><span class="n">Int64</span><span class="p">(</span><span class="mi">3</span><span class="p">)))</span><span class="w"> </span><span class="o">|</span>
+<span class="o">+</span><span class="c1">----------------------------------------------------------------------------+</span>
+<span class="o">|</span><span class="w"> </span><span class="k">true</span><span class="w">                                                                       </span><span class="o">|</span>
+<span class="o">+</span><span class="c1">----------------------------------------------------------------------------+</span>
+</pre></div>
+</div>
+</section>
+<section id="op-at-time-zone">
+<span id="at-time-zone"></span><h3><code class="docutils literal notranslate"><span class="pre">AT</span> <span class="pre">TIME</span> <span class="pre">ZONE</span></code><a class="headerlink" href="#op-at-time-zone" title="Link to this heading">#</a></h3>
 <p>Converts between timezone-naive and timezone-aware timestamps, following
 PostgreSQL. <code class="docutils literal notranslate"><span class="pre">AT</span> <span class="pre">TIME</span> <span class="pre">ZONE</span></code> always returns the <em>other</em> kind of timestamp from
 the one it is given:</p>
@@ -1025,6 +1031,79 @@ timestamps at all (a string literal, for example) are cast to
 <p>Note that a timezone written as a fixed offset string follows the ISO 8601
 convention, so <code class="docutils literal notranslate"><span class="pre">'+05:30'</span></code> is 5 hours 30 minutes <em>east</em> of UTC. PostgreSQL
 applies the opposite (POSIX) convention to offsets spelled this way.</p>
+</section>
+<section id="op-like-any">
+<span id="like-any"></span><h3><code class="docutils literal notranslate"><span class="pre">LIKE</span> <span class="pre">ANY</span></code><a class="headerlink" href="#op-like-any" title="Link to this heading">#</a></h3>
+<p>Like Any: <code class="docutils literal notranslate"><span class="pre">expression</span> <span class="pre">LIKE</span> <span class="pre">ANY</span> <span class="pre">(pattern1,</span> <span class="pre">...,</span> <span class="pre">patternN)</span></code> is true when
+<code class="docutils literal notranslate"><span class="pre">expression</span></code> matches at least one pattern. It is the same as
+<code class="docutils literal notranslate"><span class="pre">expression</span> <span class="pre">LIKE</span> <span class="pre">pattern1</span> <span class="pre">OR</span> <span class="pre">...</span> <span class="pre">OR</span> <span class="pre">expression</span> <span class="pre">LIKE</span> <span class="pre">patternN</span></code>, following Spark.</p>
+<div class="highlight-sql notranslate"><div class="highlight"><pre><span></span><span class="o">&gt;</span><span class="w"> </span><span class="k">SELECT</span><span class="w"> </span><span class="s1">&#39;datafusion&#39;</span><span class="w"> </span><span class="k">LIKE</span><span class="w"> </span><span class="k">ANY</span><span class="w"> </span><span class="p">(</span><span class="s1">&#39;dat%&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;%sql&#39;</span><span class="p">)</span><span class="w"> </span><span class="k">AS</span><span class="w"> </span><span class="n">like_any</span><span class="p">;</span>
+<span class="o">+</span><span class="c1">----------+</span>
+<span class="o">|</span><span class="w"> </span><span class="n">like_any</span><span class="w"> </span><span class="o">|</span>
+<span class="o">+</span><span class="c1">----------+</span>
+<span class="o">|</span><span class="w"> </span><span class="k">true</span><span class="w">     </span><span class="o">|</span>
+<span class="o">+</span><span class="c1">----------+</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">NOT</span></code> before <code class="docutils literal notranslate"><span class="pre">LIKE</span></code> applies to each pattern, so <code class="docutils literal notranslate"><span class="pre">expression</span> <span class="pre">NOT</span> <span class="pre">LIKE</span> <span class="pre">ANY</span> <span class="pre">(...)</span></code>
+is true when <code class="docutils literal notranslate"><span class="pre">expression</span></code> fails to match at least one pattern. <code class="docutils literal notranslate"><span class="pre">NOT</span></code> before the
+expression negates the whole match:</p>
+<div class="highlight-sql notranslate"><div class="highlight"><pre><span></span><span class="o">&gt;</span><span class="w"> </span><span class="k">SELECT</span>
+<span class="w">  </span><span class="s1">&#39;datafusion&#39;</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">LIKE</span><span class="w"> </span><span class="k">ANY</span><span class="w"> </span><span class="p">(</span><span class="s1">&#39;dat%&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;%sql&#39;</span><span class="p">)</span><span class="w"> </span><span class="k">AS</span><span class="w"> </span><span class="n">per_pattern</span><span class="p">,</span>
+<span class="w">  </span><span class="k">NOT</span><span class="w"> </span><span class="s1">&#39;datafusion&#39;</span><span class="w"> </span><span class="k">LIKE</span><span class="w"> </span><span class="k">ANY</span><span class="w"> </span><span class="p">(</span><span class="s1">&#39;dat%&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;%sql&#39;</span><span class="p">)</span><span class="w"> </span><span class="k">AS</span><span class="w"> </span><span class="n">whole_match</span><span class="p">;</span>
+<span class="o">+</span><span class="c1">-------------+-------------+</span>
+<span class="o">|</span><span class="w"> </span><span class="n">per_pattern</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">whole_match</span><span class="w"> </span><span class="o">|</span>
+<span class="o">+</span><span class="c1">-------------+-------------+</span>
+<span class="o">|</span><span class="w"> </span><span class="k">true</span><span class="w">        </span><span class="o">|</span><span class="w"> </span><span class="k">false</span><span class="w">       </span><span class="o">|</span>
+<span class="o">+</span><span class="c1">-------------+-------------+</span>
+</pre></div>
+</div>
+<p>An <code class="docutils literal notranslate"><span class="pre">ESCAPE</span></code> character applies to every pattern:</p>
+<div class="highlight-sql notranslate"><div class="highlight"><pre><span></span><span class="o">&gt;</span><span class="w"> </span><span class="k">SELECT</span><span class="w"> </span><span class="s1">&#39;data_fusion&#39;</span><span class="w"> </span><span class="k">LIKE</span><span class="w"> </span><span class="k">ANY</span><span class="w"> </span><span class="p">(</span><span class="s1">&#39;data\_%&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;%sql&#39;</span><span class="p">)</span><span class="w"> </span><span class="k">ESCAPE</span><span class="w"> </span><span class="s1">&#39;\&#39;</span><span class="w"> </span><span class="k">AS</span><span class="w"> </span><span class="n">escaped</span><span class="p">;</span>
+<span class="o">+</span><span class="c1">---------+</span>
+<span class="o">|</span><span class="w"> </span><span class="n">escaped</span><span class="w"> </span><span class="o">|</span>
+<span class="o">+</span><span class="c1">---------+</span>
+<span class="o">|</span><span class="w"> </span><span class="k">true</span><span class="w">    </span><span class="o">|</span>
+<span class="o">+</span><span class="c1">---------+</span>
+</pre></div>
+</div>
+<p>A NULL pattern gives NULL only when no other pattern matches. A NULL
+expression gives NULL:</p>
+<div class="highlight-sql notranslate"><div class="highlight"><pre><span></span><span class="o">&gt;</span><span class="w"> </span><span class="k">SELECT</span>
+<span class="w">  </span><span class="s1">&#39;datafusion&#39;</span><span class="w"> </span><span class="k">LIKE</span><span class="w"> </span><span class="k">ANY</span><span class="w"> </span><span class="p">(</span><span class="s1">&#39;dat%&#39;</span><span class="p">,</span><span class="w"> </span><span class="k">NULL</span><span class="p">)</span><span class="w"> </span><span class="k">AS</span><span class="w"> </span><span class="n">one_match</span><span class="p">,</span>
+<span class="w">  </span><span class="s1">&#39;datafusion&#39;</span><span class="w"> </span><span class="k">LIKE</span><span class="w"> </span><span class="k">ANY</span><span class="w"> </span><span class="p">(</span><span class="s1">&#39;%sql&#39;</span><span class="p">,</span><span class="w"> </span><span class="k">NULL</span><span class="p">)</span><span class="w"> </span><span class="k">AS</span><span class="w"> </span><span class="n">no_match</span><span class="p">,</span>
+<span class="w">  </span><span class="k">NULL</span><span class="w"> </span><span class="k">LIKE</span><span class="w"> </span><span class="k">ANY</span><span class="w"> </span><span class="p">(</span><span class="s1">&#39;dat%&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;%sql&#39;</span><span class="p">)</span><span class="w"> </span><span class="k">AS</span><span class="w"> </span><span class="n">null_subject</span><span class="p">;</span>
+<span class="o">+</span><span class="c1">-----------+----------+--------------+</span>
+<span class="o">|</span><span class="w"> </span><span class="n">one_match</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">no_match</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">null_subject</span><span class="w"> </span><span class="o">|</span>
+<span class="o">+</span><span class="c1">-----------+----------+--------------+</span>
+<span class="o">|</span><span class="w"> </span><span class="k">true</span><span class="w">      </span><span class="o">|</span><span class="w"> </span><span class="k">NULL</span><span class="w">     </span><span class="o">|</span><span class="w"> </span><span class="k">NULL</span><span class="w">         </span><span class="o">|</span>
+<span class="o">+</span><span class="c1">-----------+----------+--------------+</span>
+</pre></div>
+</div>
+<p>Snowflake differs here: its <code class="docutils literal notranslate"><span class="pre">LIKE</span> <span class="pre">ANY</span></code> returns NULL when any argument is NULL,
+so <code class="docutils literal notranslate"><span class="pre">'datafusion'</span> <span class="pre">LIKE</span> <span class="pre">ANY</span> <span class="pre">('dat%',</span> <span class="pre">NULL)</span></code> is NULL in Snowflake.</p>
+<p>The patterns must be a parenthesized list. An array of patterns, such as
+<code class="docutils literal notranslate"><span class="pre">ARRAY['dat%',</span> <span class="pre">'%sql']</span></code> or <code class="docutils literal notranslate"><span class="pre">make_array('dat%',</span> <span class="pre">'%sql')</span></code>, is not supported.
+Neither is a subquery that supplies the pattern list, such as
+<code class="docutils literal notranslate"><span class="pre">LIKE</span> <span class="pre">ANY</span> <span class="pre">(SELECT</span> <span class="pre">'dat%')</span></code>.</p>
+<p><code class="docutils literal notranslate"><span class="pre">expression</span></code> must not be volatile, because each pattern could see a different
+value. For example, <code class="docutils literal notranslate"><span class="pre">CAST(random()</span> <span class="pre">AS</span> <span class="pre">VARCHAR)</span> <span class="pre">LIKE</span> <span class="pre">ANY</span> <span class="pre">('0%',</span> <span class="pre">'%')</span></code> is
+rejected. Volatile patterns are allowed. A scalar subquery without volatile
+functions, such as <code class="docutils literal notranslate"><span class="pre">(SELECT</span> <span class="pre">max(s)</span> <span class="pre">FROM</span> <span class="pre">t)</span></code>, can be <code class="docutils literal notranslate"><span class="pre">expression</span></code>.</p>
+<p><code class="docutils literal notranslate"><span class="pre">LIKE</span> <span class="pre">ALL</span></code> and <code class="docutils literal notranslate"><span class="pre">LIKE</span> <span class="pre">SOME</span></code> are not supported.</p>
+</section>
+<section id="op-ilike-any">
+<span id="ilike-any"></span><h3><code class="docutils literal notranslate"><span class="pre">ILIKE</span> <span class="pre">ANY</span></code><a class="headerlink" href="#op-ilike-any" title="Link to this heading">#</a></h3>
+<p>Case-Insensitive Like Any: the same as <a class="reference internal" href="#op-like-any"><code class="docutils literal notranslate"><span class="pre">LIKE</span> <span class="pre">ANY</span></code></a>, using
+<code class="docutils literal notranslate"><span class="pre">ILIKE</span></code> for each pattern.</p>
+<div class="highlight-sql notranslate"><div class="highlight"><pre><span></span><span class="o">&gt;</span><span class="w"> </span><span class="k">SELECT</span><span class="w"> </span><span class="s1">&#39;DataFusion&#39;</span><span class="w"> </span><span class="k">ILIKE</span><span class="w"> </span><span class="k">ANY</span><span class="w"> </span><span class="p">(</span><span class="s1">&#39;dat%&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;%sql&#39;</span><span class="p">)</span><span class="w"> </span><span class="k">AS</span><span class="w"> </span><span class="n">ilike_any</span><span class="p">;</span>
+<span class="o">+</span><span class="c1">-----------+</span>
+<span class="o">|</span><span class="w"> </span><span class="n">ilike_any</span><span class="w"> </span><span class="o">|</span>
+<span class="o">+</span><span class="c1">-----------+</span>
+<span class="o">|</span><span class="w"> </span><span class="k">true</span><span class="w">      </span><span class="o">|</span>
+<span class="o">+</span><span class="c1">-----------+</span>
+</pre></div>
+</div>
 </section>
 </section>
 <section id="literals">
@@ -1116,7 +1195,7 @@ bar
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -1150,6 +1229,7 @@ bar
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#op-re-match-i"><code class="docutils literal notranslate"><span class="pre">~*</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#op-re-not-match"><code class="docutils literal notranslate"><span class="pre">!~</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#op-re-not-match-i"><code class="docutils literal notranslate"><span class="pre">!~*</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#op-rlike"><code class="docutils literal notranslate"><span class="pre">RLIKE</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id17"><code class="docutils literal notranslate"><span class="pre">~~</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id18"><code class="docutils literal notranslate"><span class="pre">~~*</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id19"><code class="docutils literal notranslate"><span class="pre">!~~</span></code></a></li>
@@ -1173,7 +1253,10 @@ bar
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#op-str-cat"><code class="docutils literal notranslate"><span class="pre">||</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#op-arr-contains"><code class="docutils literal notranslate"><span class="pre">@&gt;</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#op-arr-contained-by"><code class="docutils literal notranslate"><span class="pre">&lt;@</span></code></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#at-time-zone"><code class="docutils literal notranslate"><span class="pre">AT</span> <span class="pre">TIME</span> <span class="pre">ZONE</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#op-arr-overlap"><code class="docutils literal notranslate"><span class="pre">&amp;&amp;</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#op-at-time-zone"><code class="docutils literal notranslate"><span class="pre">AT</span> <span class="pre">TIME</span> <span class="pre">ZONE</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#op-like-any"><code class="docutils literal notranslate"><span class="pre">LIKE</span> <span class="pre">ANY</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#op-ilike-any"><code class="docutils literal notranslate"><span class="pre">ILIKE</span> <span class="pre">ANY</span></code></a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#literals">Literals</a><ul class="nav section-nav flex-column">
@@ -1221,8 +1304,8 @@ bar
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
 <!-- Based on pydata_sphinx_theme/footer.html -->
 <footer class="footer mt-5 mt-md-0">

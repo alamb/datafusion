@@ -26,25 +26,25 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="../_static/theme_overrides.css?v=d08b24aa" />
+    <link rel="stylesheet" type="text/css" href="../_static/theme_overrides.css?v=543d738a" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
     <script src="../_static/documentation_options.js?v=a8da1a53"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'user-guide/concepts-readings-events';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.23.0';
-        DOCUMENTATION_OPTIONS.theme_switcher_json_url = '/datafusion/_static/versions.json';
+        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
+        DOCUMENTATION_OPTIONS.theme_switcher_json_url = '/_static/versions.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'main';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
             false;
@@ -107,7 +107,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -179,14 +179,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -206,7 +206,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -220,7 +220,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -256,14 +256,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -350,21 +350,7 @@
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../library-user-guide/index.html">Introduction</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../library-user-guide/securing-datafusion.html">Securing DataFusion</a></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../library-user-guide/upgrading/index.html">Upgrade Guides</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="../library-user-guide/upgrading/56.0.0.html">DataFusion 56.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../library-user-guide/upgrading/55.0.0.html">DataFusion 55.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../library-user-guide/upgrading/54.0.0.html">DataFusion 54.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../library-user-guide/upgrading/53.0.0.html">DataFusion 53.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../library-user-guide/upgrading/52.0.0.html">DataFusion 52.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../library-user-guide/upgrading/51.0.0.html">DataFusion 51.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../library-user-guide/upgrading/50.0.0.html">DataFusion 50.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../library-user-guide/upgrading/49.0.0.html">DataFusion 49.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../library-user-guide/upgrading/48.0.1.html">DataFusion 48.0.1</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../library-user-guide/upgrading/48.0.0.html">DataFusion 48.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../library-user-guide/upgrading/47.0.0.html">DataFusion 47.0.0</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../library-user-guide/upgrading/46.0.0.html">DataFusion 46.0.0</a></li>
-</ul>
-</details></li>
+<li class="toctree-l1"><a class="reference internal" href="../library-user-guide/upgrading/index.html">Upgrade Guide</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../library-user-guide/extensions.html">Extensions List</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../library-user-guide/using-the-sql-api.html">Using the SQL API</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../library-user-guide/extending-sql.html">Extending SQL Syntax</a></li>
@@ -394,7 +380,10 @@
 <li class="toctree-l1"><a class="reference internal" href="../contributor-guide/development_environment.html">Development Environment</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../contributor-guide/architecture.html">Architecture</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../contributor-guide/architecture/dependency-graph.html">Workspace Dependency Graph</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../contributor-guide/testing.html">Testing</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../contributor-guide/testing.html">Testing</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../contributor-guide/testing_infrastructure.html">Testing Infrastructure</a></li>
+</ul>
+</details></li>
 <li class="toctree-l1"><a class="reference internal" href="../contributor-guide/api-health.html">API health policy</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../contributor-guide/howtos.html">HOWTOs</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../contributor-guide/release_management.html">Release Management</a></li>
@@ -418,6 +407,7 @@
 <li class="toctree-l1"><a class="reference external" href="https://datafusion.apache.org/comet/">DataFusion Comet</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://datafusion.apache.org/java/">DataFusion Java</a></li>
 <li class="toctree-l1"><a class="reference external" href="https://datafusion.apache.org/python/">DataFusion Python</a></li>
+<li class="toctree-l1"><a class="reference external" href="https://github.com/apache/datafusion-spark/">DataFusion Spark</a></li>
 </ul>
 
     
@@ -457,7 +447,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">Concepts, Readings, Events</span></li>
@@ -477,28 +467,15 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <!---
-  Licensed to the Apache Software Foundation (ASF) under one
-  or more contributor license agreements.  See the NOTICE file
-  distributed with this work for additional information
-  regarding copyright ownership.  The ASF licenses this file
-  to you under the Apache License, Version 2.0 (the
-  "License"); you may not use this file except in compliance
-  with the License.  You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-  Unless required by applicable law or agreed to in writing,
-  software distributed under the License is distributed on an
-  "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
-  KIND, either express or implied.  See the License for the
-  specific language governing permissions and limitations
-  under the License.
+  <!--
+SPDX-License-Identifier: Apache-2.0
+SPDX-FileCopyrightText: See the NOTICE file distributed with this work for additional information regarding copyright ownership
+SPDX-FileContributor: Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements
 -->
 <section id="concepts-readings-events">
 <h1>Concepts, Readings, Events<a class="headerlink" href="#concepts-readings-events" title="Link to this heading">#</a></h1>
 <section id="background-concepts">
-<h2>🧭 Background Concepts<a class="headerlink" href="#background-concepts" title="Link to this heading">#</a></h2>
+<span id="-background-concepts"></span><h2>🧭 Background Concepts<a class="headerlink" href="#background-concepts" title="Link to this heading">#</a></h2>
 <ul class="simple">
 <li><p><strong>2024-06-13</strong>: <a class="reference external" href="https://dl.acm.org/doi/10.1145/3626246.3653368">2024 ACM SIGMOD International Conference on Management of Data: Apache Arrow DataFusion: A Fast, Embeddable, Modular Analytic Query Engine</a> - <a class="reference external" href="https://andrew.nerdnetworks.org/pdf/SIGMOD-2024-lamb.pdf">Download</a>, <a class="reference external" href="https://youtu.be/-DpKcPfnNms">Talk</a>, <a class="reference external" href="https://docs.google.com/presentation/d/1gqcxSNLGVwaqN0_yJtCbNm19-w5pqPuktII5_EDA6_k/edit#slide=id.p">Slides</a>, <a class="reference external" href="https://youtu.be/-DpKcPfnNms">Recording </a></p></li>
 <li><p><strong>2024-06-07</strong>: <a class="reference external" href="https://www.youtube.com/watch?v=-DpKcPfnNms&amp;t=5s">Video: SIGMOD 2024 Practice: Apache Arrow DataFusion A Fast, Embeddable, Modular Analytic Query Engine</a> - <a class="reference external" href="https://docs.google.com/presentation/d/1gqcxSNLGVwaqN0_yJtCbNm19-w5pqPuktII5_EDA6_k/edit#slide=id.p">Slides</a></p></li>
@@ -509,9 +486,11 @@
 </ul>
 </section>
 <section id="good-reads">
-<h2>✨ Good Reads<a class="headerlink" href="#good-reads" title="Link to this heading">#</a></h2>
+<span id="-good-reads"></span><h2>✨ Good Reads<a class="headerlink" href="#good-reads" title="Link to this heading">#</a></h2>
 <p>This is a list of DataFusion related blog posts, articles, and other resources. Please open a PR to add any new resources you create or find</p>
 <ul class="simple">
+<li><p><strong>2026-11-30</strong> <a class="reference external" href="https://www.datadoghq.com/blog/engineering/distributed-datafusion-metrics-queries/">Blog: Scaling metrics queries for AI workloads with Distributed DataFusion</a></p></li>
+<li><p><strong>2026-10-24</strong> <a class="reference external" href="https://datafusion.apache.org/blog/2026/10/24/point-queries/">Blog: Best Practices for Single Row Lookups (Point Queries)</a></p></li>
 <li><p><strong>2026-10-01</strong> <a class="reference external" href="https://www.datadoghq.com/blog/engineering/distributed-datafusion/">Blog: How we extended Apache DataFusion to execute one query across many machines</a></p></li>
 <li><p><strong>2026-07-29</strong> <a class="reference external" href="https://ducklake.select/2026/07/29/bringing-ducklake-to-datafusion/">Blog: Bringing DuckLake to DataFusion</a></p></li>
 <li><p><strong>2026-07-20</strong> <a class="reference external" href="https://datafusion.apache.org/blog/2026/07/20/sort-pushdown/">Blog: Optimizing for Almost Sorted Data: Sort Pushdown in Apache DataFusion</a></p></li>
@@ -577,7 +556,7 @@
 </ul>
 </section>
 <section id="videos">
-<h2>🎥 Videos<a class="headerlink" href="#videos" title="Link to this heading">#</a></h2>
+<span id="-videos"></span><h2>🎥 Videos<a class="headerlink" href="#videos" title="Link to this heading">#</a></h2>
 <ul class="simple">
 <li><p><strong>2026-04-04</strong> <a class="reference external" href="https://www.youtube.com/watch?v=TeFsBVIYBis">Video: Generalized Consensus &amp; Native Top-K Joins in ParadeDB</a></p></li>
 <li><p><strong>2026-03-24</strong> <a class="reference external" href="https://www.youtube.com/watch?v=HkYF2So6nHQ">Podcast: The Data Fusion Secret &amp; Why Custom Query Engines Fail with Nikita Lapkov</a></p></li>
@@ -605,7 +584,7 @@
 </ul>
 </section>
 <section id="release-notes-updates">
-<h2>📅 Release Notes &amp; Updates<a class="headerlink" href="#release-notes-updates" title="Link to this heading">#</a></h2>
+<span id="-release-notes--updates"></span><h2>📅 Release Notes &amp; Updates<a class="headerlink" href="#release-notes-updates" title="Link to this heading">#</a></h2>
 <ul class="simple">
 <li><p><strong>2026-08-09</strong> <a class="reference external" href="https://datafusion.apache.org/blog/2026/08/09/datafusion-ballista-54.1.0">Apache DataFusion Ballista 54.1.0 Released</a></p></li>
 <li><p><strong>2026-08-07</strong> <a class="reference external" href="https://datafusion.apache.org/blog/2026/08/07/datafusion-comet-1.0.0">Apache DataFusion Comet 1.0.0 Release</a></p></li>
@@ -625,10 +604,12 @@
 </section>
 </section>
 <section id="community-showcase">
-<h1>🎥 Community Showcase<a class="headerlink" href="#community-showcase" title="Link to this heading">#</a></h1>
+<span id="-community-showcase"></span><h1>🎥 Community Showcase<a class="headerlink" href="#community-showcase" title="Link to this heading">#</a></h1>
 <p>The <a class="reference external" href="https://github.com/apache/datafusion/issues/22963">DataFusion Community Showcase</a> is a
 regular virtual event where community members share what they are building with DataFusion.</p>
 <ul class="simple">
+<li><p><strong>2026-11-12</strong> <a class="reference external" href="https://www.youtube.com/watch?v=zmp-jIzZcfg">Vol. 8: Cloudflare Basin SQL (Sergio Esteves) &amp; Teradata Labs (Artur Borycki)</a></p></li>
+<li><p><strong>2026-10-15</strong> <a class="reference external" href="https://www.youtube.com/watch?v=dMUHiFvFpCc">Vol. 7: Bauplan (Jacopo Tagliabue) &amp; Phoebe Genomics (Tim Poterba)</a></p></li>
 <li><p><strong>2026-10-01</strong> <a class="reference external" href="https://www.youtube.com/watch?v=0QGbk6gnAX4">Vol. 6: Hotdata (Shefeek Jinaah) &amp; Veeva Systems (Bruce Ritchie)</a></p></li>
 <li><p><strong>2026-09-17</strong> <a class="reference external" href="https://www.youtube.com/watch?v=vD113GhJwaM">Vol. 5: Zarr DataFusion (Jayendra Parmar) &amp; Rerun.io (Timothy Saucer)</a></p></li>
 <li><p><strong>2026-08-20</strong> <a class="reference external" href="https://www.youtube.com/watch?v=oKEtmUzdPoM">Vol. 4: RDF Fusion &amp; Cloudflare R2 SQL</a></p></li>
@@ -638,9 +619,12 @@ regular virtual event where community members share what they are building with 
 </ul>
 </section>
 <section id="community-events">
-<h1>🌎 Community Events<a class="headerlink" href="#community-events" title="Link to this heading">#</a></h1>
+<span id="-community-events"></span><h1>🌎 Community Events<a class="headerlink" href="#community-events" title="Link to this heading">#</a></h1>
+<p>See the <a class="reference external" href="https://luma.com/datafusion">Apache DataFusion Luma calendar</a> for upcoming events.</p>
 <ul class="simple">
-<li><p><strong>2026-11-12</strong> <a class="reference external" href="https://github.com/apache/datafusion/discussions/25665">San Francisco Apache DataFusion Meetup</a> - <a class="reference external" href="https://luma.com/k04h0om1">RSVP</a></p></li>
+<li><p><strong>2027-03-18</strong> <a class="reference external" href="https://github.com/apache/datafusion/discussions/27385">London Apache DataFusion Meetup</a> - <a class="reference external" href="https://luma.com/rub2nj6m">RSVP</a></p></li>
+<li><p><strong>2027-01-27</strong> <a class="reference external" href="https://github.com/apache/datafusion/discussions/28174">Amsterdam Apache DataFusion Meetup</a> - <a class="reference external" href="https://luma.com/la89vzup">RSVP</a></p></li>
+<li><p><strong>2026-11-10</strong> <a class="reference external" href="https://github.com/apache/datafusion/discussions/25665">San Francisco Apache DataFusion Meetup</a> - <a class="reference external" href="https://luma.com/k04h0om1">RSVP</a>, <a class="reference external" href="https://docs.google.com/presentation/d/1ZPqxBBhGj9RVQjpXTSoGmsNstaWB2iDbEuP-mVA9OMM">Slides</a>, <a class="reference external" href="https://www.youtube.com/playlist?list=PLXu9CuRHfyg0">Recording</a></p></li>
 <li><p><strong>2026-09-30</strong> <a class="reference external" href="https://github.com/apache/datafusion/discussions/24512">London Apache DataFusion Meetup</a> - <a class="reference external" href="https://luma.com/r12f1t5o">RSVP</a></p></li>
 <li><p><strong>2026-09-03</strong> <a class="reference external" href="https://github.com/apache/datafusion/discussions/21541">Boston Apache DataFusion Meetup</a> - <a class="reference external" href="https://luma.com/yexgqifv">RSVP</a></p></li>
 <li><p><strong>2026-08-13</strong> <a class="reference external" href="https://github.com/apache/datafusion/discussions/24013">San Francisco Apache DataFusion Meetup</a> - <a class="reference external" href="https://luma.com/gk3s2vib">RSVP</a></p></li>
@@ -701,7 +685,7 @@ regular virtual event where community members share what they are building with 
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -764,8 +748,8 @@ regular virtual event where community members share what they are building with 
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
 <!-- Based on pydata_sphinx_theme/footer.html -->
 <footer class="footer mt-5 mt-md-0">
